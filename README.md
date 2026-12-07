@@ -1,21 +1,18 @@
 # Hi there,
 
-### I'm Fabian · Software etc.
+### I'm Fabian
 
 Currently, I mainly work with **Python**, especially for prototyping, automation, data processing, and experiments.
 
-I'm interested in **AI, computer science, cybersecurity, robotics, game development, backend systems, web technologies, hardware, and aeronautical computing**.
+I'm interested in **AI, computer science, cybersecurity, game development, backend systems, web technologies, hardware, and aeronautical computing**.
 
 ---
 
 ## About Me
 
 - Mainly working with **Python**
-- Learning by building and experimenting
 - Interested in **AI, LLMs, STT, TTS, and automation**
-- Exploring different areas of computer science
 - Interested in **hackathons and collaborative projects**
-- Always trying out new technologies and ideas
 
 ---
 
@@ -40,33 +37,6 @@ I'm interested in **AI, computer science, cybersecurity, robotics, game developm
 ### Platforms
 
 [![Platforms](https://skillicons.dev/icons?i=windows,linux)](https://skillicons.dev)
-
----
-
-## Interests
-
-- **AI & LLMs** — intelligent applications, STT, TTS
-- **Computer Science** — algorithms, systems, and fundamentals
-- **Automation & Data** — tools, processing, and workflows
-- **Cybersecurity** — security concepts and experimentation
-- **Web & Backend** — APIs, services, and applications
-- **Game Development** — game systems and simulation
-- **Robotics & Hardware** — software and physical systems
-- **Aeronautical Computing** — software and simulation
-
----
-
-## Projects
-
-### TACOR
-
-A long-term project exploring **software, simulation, data, and science**.
-
-### AbiDesk
-
-A software project built around a real-world use case.
-
----
 
 ## Hackathons & Collaboration
 
